@@ -1,6 +1,6 @@
 # Maintainer: CharOfString <root@charofstring.cc>
 pkgname=gxde-deepin-camera
-pkgver=6.5.49
+pkgver=6.5.51
 pkgrel=1
 pkgdesc='Camera application for GXDE'
 arch=('x86_64' 'aarch64')
